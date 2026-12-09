@@ -1,0 +1,15 @@
+# Core ASR pipeline
+faster-whisper>=1.1.0
+av==13.1.0
+onnxruntime>=1.16
+numpy>=1.26
+soundfile>=0.12
+soxr>=0.3
+tqdm>=4.66
+huggingface_hub>=0.23
+
+# CUDA runtime for ctranslate2 (GPU inference)
+# install.cmd installs the matching torch build separately via the
+# PyTorch index URL; these two provide cublas/cudnn DLLs.
+nvidia-cublas-cu12; platform_system == "Windows"
+nvidia-cudnn-cu12; platform_system == "Windows"

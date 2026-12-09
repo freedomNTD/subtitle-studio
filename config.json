@@ -1,0 +1,37 @@
+{
+  "_说明": "所有路径相对项目根目录。整个文件夹可搬到任意位置。",
+
+  "asr_backend": "kotoba",
+  "model_dir": "models/kotoba-ja",
+  "model_fallback": "large-v3",
+  "cohere_dir": "models/cohere-2",
+
+  "ffmpeg_candidates": [
+    "bin/ffmpeg.exe",
+    "ffmpeg.exe"
+  ],
+
+  "work_dir": "work",
+
+  "translate_endpoint": "http://127.0.0.1:8095",
+  "translate_model": "Hy-MT3-1.8B",
+  "translate_start_bat": "start-translate.cmd",
+  "translate_timeout": 30,
+
+  "beam_size": 5,
+  "vad_filter": false,
+  "no_speech_threshold": 0.9,
+  "device": "cuda",
+  "compute_type": "float16",
+
+  "vad_threshold": 0.35,
+  "vad_min_speech_ms": 150,
+  "vad_min_silence_ms": 300,
+  "vad_merge_gap": 0.8,
+  "vad_max_span": 20.0,
+  "vad_pad": 0.25,
+
+  "batch_size": 8,
+  "concurrency": 3,
+  "max_line_chars": 90
+}
