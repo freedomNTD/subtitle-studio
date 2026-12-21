@@ -175,7 +175,7 @@ subtitle-studio/
 
 ## 许可
 
-代码 MIT。模型各自遵循其原始协议：
+代码以 [MIT-NC（MIT 非商业许可）](LICENSE) 发布：仅限非商业用途，商业使用需另行授权。模型各自遵循其原始协议：
 
 - kotoba-whisper v2.0：Apache-2.0
 - Hy-MT3-1.8B：Apache-2.0
