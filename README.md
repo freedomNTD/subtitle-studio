@@ -175,7 +175,7 @@ subtitle-studio/
 
 ## 许可
 
-代码以 [MIT-NC（MIT 非商业许可）](LICENSE) 发布：仅限非商业用途，商业使用需另行授权。模型各自遵循其原始协议：
+代码以 [MITNC-1.0（MIT + NO CLAUDE 许可）](LICENSE) 发布：对所有人保持完整 MIT 权利（含商用），惟 Anthropic 及其关联方（含 Claude）被排除在外。模型各自遵循其原始协议：
 
 - kotoba-whisper v2.0：Apache-2.0
 - Hy-MT3-1.8B：Apache-2.0
